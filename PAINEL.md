@@ -2,52 +2,57 @@
 
 Temporada: **T1 — Reta final ABDI (12/11 → 20/12/2026)** · Próxima: **T2 — Reta final Pós IA (21/12/2026 → 18/02/2027)** · Grade: [plano diário](plano/plano-diario.md) · Por quê: [análise](plano/analise.md)
 
-Atualizado em: 2026-11-29 · Semana **2026-W49 (Semana B)** · [revisão W48](revisoes/2026-W48.md)
+Atualizado em: 2026-12-07 · Semana **2026-W50 (Semana A)** · [revisão W49](revisoes/2026-W49.md)
 
 ## ⚠ Alertas
-- **Finanças: 46 dias sem contato.** Nenhuma ação aconteceu em 4 datas seguidas. Agora estão coladas no Combo do Café: **Ação 1 (ligação ao Santander) na seg 30/11** · Ações 2–3 (app) na ter 01/12. A espera da Ação 1 custa ~R$ 436 por mês.
-- ABDI: **separar o currículo Anexo IV e os títulos na seg 30/11** (20 min, fora dos blocos) · **teste da plataforma na qui 03/12** (obrigatório) · janela de envio de 03/12 16h a 22/12 16h, envio sugerido no dom 06/12 · **Simulado 4 no sáb 05/12**, sem tempo mínimo.
-- ABDI: **Simulado 3: 41/60** (G **14** · I 14 · E 13), o melhor até agora. Os Gerais se recuperaram. Os erros dos Institucionais e dos Específicos vieram de tópicos ainda não estudados.
-- Inglês: **Teste do Minuto nº 3 antecipado para sex 04/12**, de manhã, antes do Combo. A semana 11 teve corrente 5/7, a melhor do plano.
-- Pós IA: **11/290 unidades** (MCP, mód. 02–05), à frente da meta (W49: 14). Seg 30/11 e sex 04/12: MCP, Módulo 06; a qui 03/12 vai para a ABDI.
-- Saúde: **semana 1 🟢** (2/3 corridas, ambas em Z2). Semana 2: **1º fartlek na ter 01/12**. Atenção ao sono (6 h) e ao joelho direito (dor leve na força). **O Teste de 3 km (sáb 19/12) cai na véspera da prova da ABDI**: decidir a nova data até a revisão W50.
-- Temperança: **a P1 começa na seg 30/11** (até agora ela nunca tinha começado no caderno): uma linha por noite no diário 2026-S49. O painel do projeto tem 18 revisões vencidas.
-- Literatura: **ritmo Intenso desde 29/11**, 1 canto por noite. Fim previsto da *Divina Comédia* no começo de março de 2027.
+- **ABDI: o Anexo IV ainda não foi enviado.** É obrigatório e elimina sozinho. Remarcado 4 vezes. **Ter 08/12, logo depois do Combo (30 min): separar e enviar.** Prazo final: 22/12 às 16h. O teste da plataforma já foi feito.
+- ABDI: **Simulado 4: 40/60** (G 13 · I 14 · E 13), estável. Todos os Institucionais estudados. **Simulado 5, o último, no sáb 12/12**, no computador, internet e ambiente do dia da prova. Semana final 14–18/12, com o Bloco 2 suspenso.
+- **Noites em versão mínima até 20/12** (decisão de 07/12): as sessões da ABDI foram para a noite. Só a P1 é obrigatória; o canto fica opcional. Na W49, o Inglês fez 1/7, a Literatura parou em 02/12 e a P1 não teve nenhuma linha.
+- Finanças: **saiu de 54 dias parado com uma sessão grande em 07/12** (fatura Santander de dez paga; acordo com o Tayllon). **Fatura Nubank vence qui 10/12** (DEC-002).
+- Pós IA: **13/290** (meta W49: 14, dentro da tolerância). **A disciplina 11 abre na ter 08/12**: contar as aulas e ver os prazos (checkpoint 1 do Plano B). Meta W50: 20.
+- Inglês: **Teste do Minuto nº 3 na qua 09/12** (sem registro em 04/12) · **Dia 90 no sáb 12/12**.
+- Saúde: semana 2 🟢 em constância, 🟡 em intensidade (leves com FC 153–159). Semana 3: **1º intervalado na ter 08/12** e 4 corridas. **Decidir a data do Teste de 3 km no dom 13/12** (o plano marca 19/12, véspera da prova).
+- **Projeto novo: AI Eng Master.** Começa em **04/01/2027 só com o bloco de terça** (60–90 min); ciclo completo na T3. O Latim sai da terça em janeiro e vai para o sábado das Semanas A.
 
 ## Projetos (em ordem de prioridade)
 
 | # | Projeto | Modo T1 | Horário | Onde estou | Próximo passo | Último contato |
 |---|---|---|---|---|---|---|
-| 1 | [Concurso ABDI](projetos/abdi-concurso.md) | **Foco** | Seg–sex 60 min + sáb simulado | **Simulado 3: 41/60** (G 14 · I 14 · E 13) · W48 completa (S11–S14; sustentação feita) | Seg 30/11: SQL + transações e índices + **Anexo IV** (fora dos blocos) · qui 03/12: teste da plataforma | 2026-11-28 |
-| 2 | [Pós IA](projetos/pos-ia.md) | Ativo (reforçado) → **foco na T2** | Seg, qui e sex, 60 min | **11/290 unidades** (meta W48: 10 ✔) · MCP: mód. 02–05 ✔, faltam os mód. 06–08 · prazo: **18/02/2027** | Seg 30/11: MCP, Módulo 06, aulas 1–2 | 2026-11-29 |
-| 3 | [Inglês](projetos/ingles.md) | Hábito | Depois do café | Semana 11: **5/7** (Dias 034–038) · **Teste do Minuto nº 2: 83 palavras, 0 pausas** | Alvo da semana: engate `+ to` + 5 min de Anki em voz alta · **Teste do Minuto nº 3 na sex 04/12** | 2026-11-29 |
-| 4 | [Saúde](projetos/my-health.md) | Hábito | Cedo (6h–7h30), seg–sáb · check-in dom 15 min | **Sem. 1 🟢:** 2/3 corridas, **1ª vez em Z2** (FC 148–152) · força 2× · joelho dir. com dor leve na força (exercícios trocados) | Seg 30/11: Força A adaptada · **ter 01/12: fartlek 6 × 1'** · sáb 05/12: 40' L | 2026-11-29 |
-| 5 | [USD Job](projetos/usd-job.md) | Ativo (mínimo) → manutenção na T2 | Qua | CV EN e ES prontos (21/11) · *Open to Work*: decidido não ativar (25/11) | Qua 02/12: post EN da GPU (se o Anexo IV sair na segunda; senão, 09/12) | 2026-11-25 |
-| 6 | [Finanças](projetos/millionaire-mind.md) | Ativo | Depois do Combo (ações) · dom 30 min (leitura) | Plano de saída: **0 ações** (4 datas sem acontecer); Housel cap. 6 | **Seg 30/11, depois do Combo: Ação 1** · ter 01/12: Ações 2–3 | 2026-10-14 |
-| 7 | [Temperança](projetos/temperanca.md) | Hábito | Noite: P1 seg/qua/sex/sáb | **P1 iniciada (EX-008, desde 30/11)**, diário 2026-S49 criado · *Confissões* e trilha pausadas até o fim de Dante | Seg 30/11 à noite: 1ª P1 (uma linha no diário) | 2026-11-29 |
-| 8 | [Literatura](projetos/literatura.md) | Hábito | Noite, 1 canto por dia (ritmo Intenso) | *Divina Comédia*: **Inferno V ✔ (5/100 cantos)** | Inferno VI (Cérbero, gulosos, Ciacco) | 2026-11-27 |
-| 9 | [Gramática Latina](projetos/gramatica-latina.md) | Ativo (1×/sem) | Ter | **L3 Dativo ✔** (24/11, com revisão de L1–L2) | Ter 01/12: L4 | 2026-11-24 |
-| 10 | [LLM](projetos/llm-mastering.md) | Hibernação → 22/02/2027 | — | Cap. 6 feito (nota do cap. 6 em 16/11) | (na volta) cap. 7 | 2026-11-16 |
-| 11 | [COF](projetos/cof.md) | Hibernação → 22/02/2027 | — | Aula 20; análises geradas até a aula 5 | (na volta) aula 20 | 2026-11-14 |
-| 12 | [AGI](projetos/agi-master.md) | Hibernação → 22/02/2027 · leitura livre de *The Scaling Curve* liberada | — | Goodfellow cap. 5 · *The Scaling Curve* caps. 1–2 (leitura livre) | (na volta) terminar cap. 5 | 2026-11-26 |
-| 13 | [Consciência IA](projetos/conscious-ai.md) | Hibernação → 22/02/2027 | — | Heráclito, Parte XXIII | (na volta) 1ª nota | 2026-08-19 |
+| 1 | [Concurso ABDI](projetos/abdi-concurso.md) | **Foco** | Seg–sex 60 min + sáb simulado | **Simulado 4: 40/60** (16,55/25) · S15–S19 ✔, todos os Institucionais estudados · teste da plataforma ✔ · **Anexo IV pendente** | Seg 07/12: segurança de APIs + REST · **ter 08/12: Anexo IV** | 2026-12-05 |
+| 2 | [Pós IA](projetos/pos-ia.md) | Ativo (reforçado) → **foco na T2** | Seg, qui e sex, 60 min | **13/290 unidades** (meta W49: 14) · MCP: mód. 06 com 2 de 5 aulas · prazo: **18/02/2027** | Seg 07/12: MCP, Módulo 06, aulas 3–4 · ter 08/12: contar as aulas da disciplina 11 | 2026-12-07 |
+| 3 | [Inglês](projetos/ingles.md) | Hábito | Depois do café | Semana 12: **1/7** (Dia 039), motivação 1 · Teste do Minuto nº 2: 83 palavras | Versão mínima (1 min) todo dia útil · **Teste do Minuto nº 3 na qua 09/12** · Dia 90 no sáb 12/12 | 2026-12-07 |
+| 4 | [Saúde](projetos/my-health.md) | Hábito | Cedo (6h–7h30), seg–sáb · check-in dom 15 min | **Sem. 2 🟢/🟡:** 3/3 corridas + força 2×, leves com FC 153–159 · 92,6 kg, cintura 105,5 cm | **Ter 08/12: intervalado 8 × 1'** a 6:15–6:25 · qua 25' L · sáb 50' L | 2026-12-07 |
+| 5 | [USD Job](projetos/usd-job.md) | Ativo (mínimo) → manutenção na T2 | Qua | Posts e roteiro de vídeo do llama.cpp (02–03/12) · plano de 6 meses inclui o AI Eng Master · freelance Motochefe recebido (07/12) | Qua 09/12: publicar um dos posts EN do llama.cpp (se o Anexo IV já tiver saído) | 2026-12-07 |
+| 6 | [Finanças](projetos/millionaire-mind.md) | Ativo | Depois do Combo (ações) · dom 30 min | **Fatura Santander de dez paga** (atraso encerrado) · acordo com o Tayllon (jan/2027) · DEC-002 aberta | **Até qui 10/12: pagar a fatura Nubank** (DEC-002) · depois: quitar o parcelamento Santander com a 2ª parcela do 13º | 2026-12-07 |
+| 7 | [Temperança](projetos/temperanca.md) | Hábito | Noite: P1 seg/qua/sex/sáb (**só ela é obrigatória até 20/12**) | EX-008 em curso, mas **0 linhas** no diário 2026-S49 · nota nova: dicotomia do controle (02/12) | Seg 07/12 à noite: 1 linha da P1 no diário da semana (S49 ou um S50 novo) | 2026-12-02 |
+| 8 | [Literatura](projetos/literatura.md) | Hábito (**opcional até 20/12**) | Noite, 1 canto; Intenso volta em 21/12 | *Divina Comédia*: **Inferno VII ✔ (7/100 cantos)** | Inferno VIII, quando houver noite livre | 2026-12-02 |
+| 9 | [AI Eng Master](projetos/ai-eng-master.md) | Hibernação (pré-início) → 04/01/2027 | — (T2: Bloco 2 de terça, 60–90 min) | Sistema de estudo criado (01–03/12) · todos os itens em N0 | (no início, ter 05/01) sim01, linha de base · antes: adaptar o `ciclo-01.md` dentro do projeto | 2026-12-03 |
+| 10 | [Gramática Latina](projetos/gramatica-latina.md) | Ativo (1×/sem) | Ter | **L4 ✔** (01/12): fim das lições-chave dos casos | Ter 08/12: L5 | 2026-12-01 |
+| 11 | [LLM](projetos/llm-mastering.md) | Hibernação → 22/02/2027 | — | Cap. 6 feito (nota do cap. 6 em 16/11) | (na volta) cap. 7 | 2026-11-16 |
+| 12 | [COF](projetos/cof.md) | Hibernação → 22/02/2027 | — | Aula 20; análises geradas até a aula 5 | (na volta) aula 20 | 2026-11-14 |
+| 13 | [AGI](projetos/agi-master.md) | Hibernação → 22/02/2027 · leitura livre de *The Scaling Curve* liberada | — | Goodfellow cap. 5 · *The Scaling Curve* caps. 1–2 (leitura livre) | (na volta) terminar cap. 5 | 2026-11-26 |
+| 14 | [Consciência IA](projetos/conscious-ai.md) | Hibernação → 22/02/2027 | — | Heráclito, Parte XXIII | (na volta) 1ª nota | 2026-08-19 |
 
-"Último contato" usa a data mais recente com evidência (registro, commit ou arquivo) encontrada na pasta do projeto em 29/11, conferida com `python ferramentas/varredura.py`. Na Pós IA e no Latim, vale o informe do usuário. Edições feitas pelo Claude nas pastas (ex.: Literatura em 29/11) não contam como contato.
+"Último contato" usa a data mais recente com evidência (registro, commit ou arquivo) encontrada na pasta do projeto em 07/12, conferida com `python ferramentas/varredura.py`. Na Pós IA, vale o informe do usuário. Edições feitas pelo Claude nas pastas não contam como contato.
 
 ## Pendências
 - [x] Pós IA: quantos módulos ou horas faltam (16/11): 270 aulas em 10 disciplinas + 11–13 bloqueadas
 - [x] Pós IA: nomes das disciplinas corrigidos (9 = Projeto integrador; a cópia vazia saiu) (16/11)
-- [ ] Pós IA: contar as aulas da disciplina 11 quando abrir (08/12) → checkpoint 1 do Plano B
-- [ ] USD Job: revisar o plano de 6 meses (meta de 03/05/2027) com a Ofensiva começando só em 22/02 (dentro do projeto do USD Job)
+- [ ] Pós IA: contar as aulas da disciplina 11 quando abrir (ter 08/12) → checkpoint 1 do Plano B
+- [ ] USD Job: revisar o plano de 6 meses (meta de 03/05/2027) com a Ofensiva começando só em 22/02 (dentro do projeto do USD Job; o plano de lá ainda diz 21/12)
+- [ ] AI Eng Master: adaptar o `ciclo-01.md` a 1 bloco por semana até 21/02 e ao ciclo completo a partir de 22/02 (dentro do projeto do AI Eng Master)
 - [x] Inglês: Teste do Minuto nº 2 (25/11): 83 palavras
-- [ ] Finanças: Ação 1 (30/11) e Ações 2–3 (01/12) do plano de saída
-- [ ] ABDI: separar o currículo padrão (Anexo IV) e os títulos (seg 30/11) · enviar até 22/12 (sugestão: 06/12)
-- [ ] ABDI: teste da plataforma (qui 03/12)
+- [ ] Inglês: Teste do Minuto nº 3 (qua 09/12)
+- [x] Finanças: atraso do cartão Santander encerrado e acordo com o Tayllon (07/12)
+- [ ] Finanças: fatura Nubank até 10/12 (DEC-002) · quitar o parcelamento Santander (~R$ 2.370) · cheque especial do Itaú (R$ 300,26): A DEFINIR
+- [ ] **ABDI: enviar o currículo padrão (Anexo IV) e os títulos (ter 08/12; prazo final 22/12 às 16h)**
+- [x] ABDI: teste da plataforma (feito na W49, confirmado em 07/12)
 - [x] ABDI: a sustentação (ITIL 4 + SLA) entrou junto com Licitações III (26/11)
 - [x] Temperança: a leitura voltou, com a *Divina Comédia* (24/11)
 - [x] Temperança: a P1 começou de fato (EX-008 e diário 2026-S49, 29/11)
+- [ ] Temperança: a P1 deixar a 1ª linha no diário
 - [ ] Temperança: tratar as 18 revisões vencidas
-- [ ] Reprogramar as datas do plano do Latim (dentro do projeto do Latim)
-- [ ] Saúde: decidir a nova data do Teste de 3 km (o sáb 19/12 é véspera da ABDI) · marcar o check-up médico · medir a pressão arterial
-- [x] Literatura: ritmo oficial da *Divina Comédia*: Intenso (29/11)
+- [ ] Reprogramar as datas do plano do Latim (dentro do projeto do Latim), agora com o Latim quinzenal no sábado a partir de janeiro
+- [ ] Saúde: decidir a nova data do Teste de 3 km (o sáb 19/12 é véspera da ABDI) até dom 13/12 · marcar o check-up médico · medir a pressão arterial
+- [x] Literatura: ritmo oficial da *Divina Comédia*: Intenso (29/11) · versão mínima até 20/12 (07/12)
 - [ ] Literatura: escolher a tradução da *Divina Comédia* (no repositório de literatura)

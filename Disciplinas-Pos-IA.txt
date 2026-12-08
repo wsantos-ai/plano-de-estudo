@@ -1,12 +1,12 @@
 
 1 - Model Context Protocol
-	Módulo 02: 03 aulas - OK
-	Módulo 03: 02 aulas - OK
-	Módulo 04: 02 aulas - OK
-	Módulo 05: 04 aulas - OK
-	Módulo 06: 05 aulas
-	Módulo 07: 02 aulas
-	Módulo 08: 01 aulas
+	Módulo 02: 03 aulas - Aulas pendentes: 0
+	Módulo 03: 02 aulas - Aulas pendentes: 0
+	Módulo 04: 02 aulas - Aulas pendentes: 0
+	Módulo 05: 04 aulas - Aulas pendentes: 0
+	Módulo 06: 05 aulas - Aulas pendentes: 3
+	Módulo 07: 02 aulas - Aulas pendentes: 2
+	Módulo 08: 01 aulas - Aulas pendentes: 1
 	Podcast
 	Avaliação	
 2 - Criação de Agentes autônomos

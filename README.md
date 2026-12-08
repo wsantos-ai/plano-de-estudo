@@ -14,18 +14,21 @@ Central de organização dos meus projetos de estudo paralelos.
 
 Com o Claude Code: *"o que estudo hoje?"*, *"registrar sessão: 50 min de LLM, cap. 7 até 7.3, próximo: 7.4"*, *"revisão semanal"*.
 
-## Projetos
+## Projetos (em ordem de prioridade; detalhes no [PAINEL](PAINEL.md))
 
 | # | Projeto | Pasta |
 |---|---|---|
 | 1 | Concurso ABDI | `C:\www\abdi-concurso` |
-| 2 | Inglês | `C:\www\english-master` |
-| 3 | Pós IA (UniPDS) | plataforma online |
-| 4 | USD Job | `C:\www\usd-job` |
-| 5 | Finanças | `C:\www\millionaire-mind` |
-| 6 | Temperança | `C:\www\temperanca` |
-| 7 | Gramática Latina | `C:\www\gramatica-latina` |
-| 8 | LLM | `C:\www\LLM-Mastering` |
-| 9 | COF | `C:\www\cof` |
-| 10 | AGI | `C:\www\agi-master` |
-| 11 | Consciência IA | `C:\www\conscious-ai` |
+| 2 | Pós IA (UniPDS) | plataforma online |
+| 3 | Inglês | `C:\www\english-master` |
+| 4 | Saúde | `C:\www\my-health` |
+| 5 | USD Job | `C:\www\usd-job` |
+| 6 | Finanças | `C:\www\millionaire-mind` |
+| 7 | Temperança | `C:\www\temperanca` |
+| 8 | Literatura | `C:\www\literatura` |
+| 9 | AI Eng Master | `C:\www\ai-eng-master` |
+| 10 | Gramática Latina | `C:\www\gramatica-latina` |
+| 11 | LLM | `C:\www\LLM-Mastering` |
+| 12 | COF | `C:\www\cof` |
+| 13 | AGI | `C:\www\agi-master` |
+| 14 | Consciência IA | `C:\www\conscious-ai` |

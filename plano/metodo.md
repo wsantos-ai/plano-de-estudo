@@ -1,6 +1,6 @@
 # Método
 
-Objetivo: avançar em ~13 projetos em paralelo **sem abandonar nenhum** e **sem esgotar**.
+Objetivo: avançar em ~14 projetos em paralelo **sem abandonar nenhum** e **sem esgotar**.
 
 ## Ideia central: temporadas
 

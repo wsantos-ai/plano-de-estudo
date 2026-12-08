@@ -34,25 +34,29 @@ Ser aprovado e bem classificado na prova de **20/12/2026 (domingo, 13h30)**: ABD
 - **Semana W48 completa (5/5 sessões + simulado):** S11 Licitações II (2/4 → 3/4) · S12 RLM II (pré 3/4, fixação **0/4**, retomada 2/2) · S13 Licitações III **+ sustentação** (a pendência de 19/11 foi resolvida) · S14 LGPD (3/4 → 3/4 → 2/2).
 - **Simulado 3 (28/11, 79 min): 41/60, 16,85/25, acima do corte.** Gerais **14/20** (Português 5/8, RLM 4/6, Informática e legislação 5/6) · Institucionais 14/20 (erros só em artigos ainda não estudados; Licitações II e III 5/5) · Específicos 13/20 (6 dos 7 erros em tópicos não estudados). 19 erros no caderno, 19 flashcards. Calibração: as questões com "?" acertaram 61%, as sem marca, 93%. Pendência de OCR no Estatuto.
 
+- **Semana W49 completa (5/5 sessões + simulado), com S16 a S19 feitas à noite:** S15 SQL + transações (3/8; anomalias de isolamento erradas de novo) · S16 Convênios (7/8) · S17 OWASP (5/8) · S18 Informática (6/8) · S19 Ética (4/4, talvez inflado) + Planejamento Estratégico (1/4). **Todos os Institucionais estudados.** Revisão dos cartões pesada: 15 e 14 "errei" na S17 e na S18.
+- **Simulado 4 (05/12, 108 min): 40/60, 16,55/25, acima do corte.** Gerais 13 · Institucionais 14 · Específicos 13. Os 17 erros foram todos por "não sabia" (Estatuto, Licitações, RLM básico, Português, ES/UML/Java/BD). Calibração: "?" 53% de acerto; sem marca, 85%.
+- **Teste da plataforma: feito** (na W49; confirmado em 07/12). **Anexo IV: ainda não enviado.**
+
 ## Próximo passo
-Semana 2026-W49, pelo plano v2.2:
-1. **Seg 30/11:** CE, SQL + transações e índices (começar verificando `COUNT(*)` × `COUNT(coluna)`). **Fora dos blocos (20 min): separar o currículo Anexo IV e os títulos** a partir do CV EN (não foi feito em 29/11).
-2. **Ter 01/12:** CI, Convênios I + II.
-3. **Qua 02/12:** CE, OWASP Top 10. Se o Anexo IV não saiu na segunda, ele entra no Bloco 2 de hoje.
-4. **Qui 03/12:** CG, Informática I + II. **Bloco 2: teste da plataforma** (obrigatório; usar o mesmo computador e a mesma internet do dia da prova). A janela do Anexo IV abre às 16h.
-5. **Sex 04/12:** CI, Ética + Planejamento Estratégico. Com isso, todos os Institucionais estarão estudados.
-6. **Sáb 05/12: Simulado 4** + correção. **Sem tempo mínimo** (decisão de 29/11); se sobrar tempo, dar uma 2ª olhada nas questões com "?".
-7. **Dom 06/12:** enviar o Anexo IV (sugestão do plano; prazo final 22/12, 16h).
+**Ter 08/12, logo depois do Combo do Café (30 min): separar e enviar o currículo padrão (Anexo IV) e os títulos.** Obrigatório; sem ele, há eliminação. Prazo final: 22/12 às 16h. Se não sair, toma o Bloco 2 de quarta 09/12.
+Semana 2026-W50, pelo plano v2.2:
+1. **Seg 07/12:** CE, segurança de APIs e autenticação + REST, HTTP e JSON (401 × 403, JWS × JWE).
+2. **Ter 08/12:** CG, LAI, Lei 12.737 e Marco Civil.
+3. **Qua 09/12:** CE, Scrum e Kanban + Git e CI/CD.
+4. **Qui 10/12:** CE, processos de software + requisitos e UML.
+5. **Sex 11/12:** CE, arquitetura, padrões de projeto e microsserviços.
+6. **Sáb 12/12: Simulado 5, o último**, no mesmo computador, internet e ambiente do dia da prova. Sem tempo mínimo.
+Depois: 14–15/12 POO, estruturas de dados e linguagens · 16/12 lacunas do Simulado 5 · 17/12 caderno de erros e link da prova · 18/12 revisão leve e checklist · 19/12 descanso total.
 
 ## Marcos
 - [x] 2026-11-11 — Boleto pago e inscrição confirmada
 - [x] 2026-11-14 — Simulado 1 (linha de base): 35/60
 - [x] 2026-11-21 — Simulado 2: 38/60
 - [x] 2026-11-28 — Simulado 3: 41/60 (16,85/25)
-- [ ] 2026-12-05 — Simulado 4 (todos os Institucionais estudados)
-- [ ] ~~2026-11-22~~ → ~~2026-11-29~~ → **2026-11-30** — Separar o currículo padrão (Anexo IV) e os títulos (envio sugerido em 06/12)
-- [ ] 2026-12-03 — Teste da plataforma (obrigatório)
-- [ ] 2026-12-03 a 22/12 — Currículo padrão Anexo IV enviado (obrigatório) + títulos
+- [x] 2026-12-05 — Simulado 4: 40/60 (16,55/25), com todos os Institucionais estudados
+- [x] W49 — Teste da plataforma (obrigatório)
+- [ ] ~~2026-11-22~~ → ~~2026-11-29~~ → ~~2026-11-30~~ → ~~2026-12-06~~ → **2026-12-08** — Currículo padrão Anexo IV enviado (obrigatório) + títulos. Prazo final: 22/12 às 16h
 - [ ] 2026-12-12 — Último simulado completo
 - [ ] 2026-12-17 — Link da prova recebido
 - [ ] 2026-12-20 — Prova
@@ -74,3 +78,6 @@ Semana 2026-W49, pelo plano v2.2:
 - 2026-11-24 a 2026-11-27 — S11 (Licitações II), S12 (RLM II), S13 (Licitações III + sustentação) e S14 (LGPD).
 - 2026-11-28 — Simulado 3: 41/60 (16,85/25). Gerais subiram para 14/20; Institucionais caíram para 14/20 por artigos ainda não estudados.
 - 2026-11-29 — Revisão W48: o simulado de sábado passa a não ter tempo mínimo (contexto familiar). Plano da W49 montado.
+- 2026-12-01 a 2026-12-04 — S15 (SQL, 3/8), S16 (Convênios, 7/8), S17 (OWASP, 5/8), S18 (Informática, 6/8), S19 (Ética 4/4 + PE 1/4). Teste da plataforma feito na semana.
+- 2026-12-05 — Simulado 4: 40/60 (16,55/25). Todos os erros por "não sabia".
+- 2026-12-07 — Revisão W49: o Anexo IV (não enviado) vai para ter 08/12, logo depois do Combo. Noites em versão mínima até 20/12 para os outros projetos.

@@ -2,7 +2,7 @@
 nome: Consciência IA
 slug: conscious-ai
 pasta: C:\www\conscious-ai
-prioridade: 13
+prioridade: 14
 modo-T1: hibernação
 volta-em: 2027-02-22
 horario-T3: sábado, alternando com AGI

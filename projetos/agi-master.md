@@ -2,7 +2,7 @@
 nome: AGI
 slug: agi-master
 pasta: C:\www\agi-master
-prioridade: 12
+prioridade: 13
 modo-T1: hibernação
 volta-em: 2027-02-22
 horario-T3: sábado, alternando com Consciência IA

@@ -21,13 +21,16 @@ Plano de 90 dias (14/09 → 12/12/2026): passar de "travo e traduzo" para "consi
 - Erro nº 1: o engate `+ to` entre dois verbos (*decided create*, *want help* × *want to help*), que cai quando a fala acelera. Também: -s da 3ª pessoa, *persons* × *people who* e a ponte do concreto para o abstrato.
 - Leitura: *The Elephant Man*, cap. 7 (p. 45). *A Psicologia Financeira* fica só no projeto Finanças.
 
+- **Semana 12 (30/11 a 06/12): corrente 1/7** (só o Dia 039, ter 01/12), motivação 1 de 5. Teste do Minuto nº 3: sem registro. Na mesma semana, as sessões da ABDI foram para a noite (até 23h45).
+
 ## Próximo passo
-**Seg 30/11, Combo do Café:** alvo da semana inteira, o engate `+ to`: 1 min de moldes ditos rápido antes de gravar (*I decided to… · My goal is to… · I want to… · I know how to…*). Logo depois de gravar, 5 min de Anki em voz alta, começando pelos cartões de engate (ajuste do diário de bordo).
-**Sex 04/12, de manhã, antes do Combo: Teste do Minuto nº 3** (antecipado do domingo 06/12, aprovado na revisão W48).
+**Até 20/12, versão mínima vale:** áudio de 1 min todo dia útil, colado no café; a regra é não zerar dois dias seguidos. O alvo continua o engate `+ to`.
+**Qua 09/12, de manhã, antes do Combo: Teste do Minuto nº 3.**
+**Sáb 12/12: Dia 90**, retrospectiva do plano de 90 dias (no diário de bordo).
 
 ## Marcos
 - [x] 2026-11-25 (qua) — Teste do Minuto nº 2: 83 palavras, 0 pausas (depois de 3 datas que falharam: 08/11, 15/11 e 20/11)
-- [ ] ~~2026-12-06~~ → **2026-12-04 (sex)** — Teste do Minuto nº 3
+- [ ] ~~2026-12-06~~ → ~~2026-12-04 (sex)~~ → **2026-12-09 (qua)** — Teste do Minuto nº 3
 - [ ] 2026-12-12 — Dia 90: retrospectiva
 - [ ] 2026-12-21 — Áudios passam a ser treino de entrevista (plano do USD Job)
 
@@ -37,3 +40,4 @@ Plano de 90 dias (14/09 → 12/12/2026): passar de "travo e traduzo" para "consi
 - 2026-11-24 — Semana 10: corrente 3/7 (Dias 031–033); Dia 034 em 23/11. Teste do Minuto nº 2 não foi feito em 20/11; remarcado para a manhã de qua 25/11.
 - 2026-11-25 — Teste do Minuto nº 2: 83 palavras, 0 pausas longas.
 - 2026-11-29 — Semana 11: corrente 5/7 (Dias 034–038). Diário de bordo preenchido com o Claude. Revisão W48: Teste do Minuto nº 3 antecipado para sex 04/12.
+- 2026-12-07 — Semana 12: corrente 1/7 (Dia 039), motivação 1. Teste do Minuto nº 3 sem registro; remarcado para qua 09/12. Versão mínima liberada até 20/12.

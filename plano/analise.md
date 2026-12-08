@@ -1,4 +1,4 @@
-# Análise dos projetos — 2026-11-11
+# Análise dos projetos — 2026-11-11 (atualizada em 2026-12-07)
 
 Feita a partir das pastas de cada projeto (planos, registros e histórico git). Revisar na revisão de 2026-12-20.
 
@@ -93,6 +93,31 @@ As prioridades, os modos e as temporadas continuam os mesmos.
 
 Para isso, a ordem de prioridade (seção 3) foi renumerada: Saúde é a 4 e Literatura é a 8. Os outros modos e as temporadas não mudam.
 
+### Atualização de 2026-12-07 (revisão W49): situação e um projeto novo
+
+| Projeto | O que mudou | Leitura |
+|---|---|---|
+| ABDI | S15–S19 + **Simulado 4: 40/60** (G 13 · I 14 · E 13). Todos os Institucionais estudados. Teste da plataforma feito. **Anexo IV ainda não enviado** | Platô em torno de 40/60, bem acima do corte (30). Os erros são de conteúdo não visto ou não fixado. O risco que sobra é administrativo: o Anexo IV elimina sozinho |
+| Pós IA | 13/290 (meta W49: 14) | Dentro da tolerância. A disciplina 11 abre em 08/12 (checkpoint 1) |
+| Inglês, Literatura, Temperança | Inglês 1/7; Literatura parada desde 02/12; P1 sem nenhuma linha | As sessões da ABDI foram para a noite (S16–S19 terminaram entre 21h e 23h45) e engoliram os hábitos. **Decisão:** noites em versão mínima até 20/12 (só a P1) |
+| Saúde | Semana 2: 3/3 corridas + força 2×; leves acima de Z2 | O hábito da manhã é o único que resistiu à reta final |
+| Finanças | Sessão grande em 07/12, depois de 54 dias: fatura Santander paga, acordo com o Tayllon, DEC-002 | O projeto voltou a andar, puxado por um prazo real (vencimentos de 10/12) |
+| Latim | L4 concluída (01/12) | A terça funcionou duas semanas seguidas |
+
+**Projeto novo: AI Eng Master** (`C:\www\ai-eng-master`, criado em 01/12).
+
+| # | Projeto | Situação real | Prazo/marco | Evidência |
+|---|---|---|---|---|
+| 14 | **AI Eng Master** | Sistema de estudo contínuo dos fundamentos de engenharia de IA, com o método da ABDI: sessão curta seg/qua/qui/sex + simulado na terça + caderno de erros + flashcards. 12 trilhas, 5 competências-alvo (avaliação, RAG, agentes, produção, produto), níveis N0–N4. Fontes: `vllm-master` (achados medidos), LLM e AGI. Nenhuma sessão feita | Ciclo 01 planejado de **04/01 a 27/04/2027**, alinhado à meta do USD Job (03/05/2027). Pede ≈3,5 h/semana, **dentro** das horas do USD Job | `planos/ciclo-01.md`, `planos/modelo-continuo.md`, `usd-job/03-plano/plano-6-meses.md` |
+
+**Leitura:**
+- O próprio projeto foi desenhado para a Ofensiva USD, que no plano-estudo foi para a T3 (22/02). O início em 04/01 cai no meio da T2, a temporada mais apertada do ano, cuja conta (322 unidades para ~290–377 necessárias) não tem folga para 3,5 h a mais.
+- **Decisão do usuário (07/12): começa em 04/01 em versão mínima, só com o bloco de terça (60–90 min).** Ele ocupa o Bloco 2 de terça, que era do Latim. O Latim passa ao sábado das Semanas A (quinzenal) a partir de janeiro. **A conta da Pós IA não muda.** O ciclo completo começa na T3, dentro das horas do USD Job.
+- **Plano B da Pós IA** passa a usar a terça do AI Eng Master (não mais a do Latim): se for acionado, o AI Eng Master hiberna até 22/02.
+- **Prioridade 9**, logo depois da Literatura e antes do Latim: retorno concreto (critério 2, base técnica para as entrevistas do USD Job) vem antes do custo de interromper (critério 4).
+- **Sobreposições:** com a Pós IA (disciplinas 2 agentes, 6 arquitetura, 8 segurança e 10 carreira e entrevista cobrem trilhas do AI Eng Master; o que for visto lá conta como N1) e com o LLM, que é fonte do AI Eng Master. Na T3, avaliar se o bloco do LLM se junta ao AI Eng Master.
+- **Custos:** o Latim cai de 8 para 5 lições na T2. O `ciclo-01.md` do AI Eng Master precisa ser reprogramado dentro do projeto (1 bloco por semana até 21/02).
+
 ## 3. Ordem de prioridade
 
 Critérios, nesta ordem: **(1) prazo fixo e custo de perder**, **(2) retorno concreto** (renda, carreira), **(3) ser base para outros projetos**, **(4) custo de interromper** (hábitos e conteúdos sequenciais esfriam rápido).
@@ -107,11 +132,12 @@ Critérios, nesta ordem: **(1) prazo fixo e custo de perder**, **(2) retorno con
 | 6 | **Finanças** | As ações de dívida rendem mais que qualquer estudo. 30 min por semana, focados em agir. |
 | 7 | **Temperança** | Leve, e sustenta o resto (akrasia, intenções de implementação). Fica à noite (P1), sem disputar blocos. |
 | 8 | **Literatura** | *(entrou em 29/11, saindo do Temperança)* Sem prazo; prazer e profundidade. 20 min à noite, sem disputar blocos. |
-| 9 | **Gramática Latina** | Conteúdo sequencial: parar faz perder os paradigmas. Mantém 1 lição por semana até 20/12, depois acelera. |
-| 10 | **LLM** | Útil para o USD Job (portfólio RAG), mas sem prazo. *(16/11)* Hiberna até 22/02/2027. |
-| 11 | **COF** | Sem prazo. *(16/11)* Hiberna até 22/02/2027. |
-| 12 | **AGI** | Teoria de base (Goodfellow), sem prazo. **Hiberna até 22/02/2027.** |
-| 13 | **Consciência IA** | Sem prazo, repositório parado. **Hiberna até 22/02/2027** (ler Heráclito por prazer está liberado). |
+| 9 | **AI Eng Master** | *(entrou em 07/12)* Base técnica verificável para as entrevistas do USD Job. Começa em 04/01/2027 só com o bloco de terça; ciclo completo na T3. |
+| 10 | **Gramática Latina** | Conteúdo sequencial: parar faz perder os paradigmas. 1 lição por semana até dezembro, quinzenal (sábado A) na T2, acelera na T3. |
+| 11 | **LLM** | Útil para o USD Job (portfólio RAG), mas sem prazo. *(16/11)* Hiberna até 22/02/2027. É fonte do AI Eng Master. |
+| 12 | **COF** | Sem prazo. *(16/11)* Hiberna até 22/02/2027. |
+| 13 | **AGI** | Teoria de base (Goodfellow), sem prazo. **Hiberna até 22/02/2027.** |
+| 14 | **Consciência IA** | Sem prazo, repositório parado. **Hiberna até 22/02/2027** (ler Heráclito por prazer está liberado). |
 
 ## 4. Sequência e ligações entre projetos
 
@@ -121,6 +147,9 @@ ABDI (até 20/12) ──► libera 60 min/dia ──► USD Job: Ofensiva (21/12
 Inglês: Dia 90 (12/12) ──► áudios viram treino de entrevista (21/12)
                                                            │
 LLM: cap. 7–11 ──► cap. 12 (RAG) ──► Projeto 2 do portfólio (Fase 2 do USD Job)
+
+vllm-master + LLM + AGI (fontes) ──► AI Eng Master (terça na T2, ciclo completo na T3) ──► entrevistas e posts EN do USD Job
+Pós IA (disc. 2, 6, 8, 10) ──────────┘
 
 COF ──► AGI-INSIGHTS ──┐
 Heráclito (Consc. IA) ─┼──► trilha "IA teórica" (AGI + Consciência IA alternados, a partir de 21/12)
@@ -139,8 +168,8 @@ Sobreposições a resolver:
 
 | Temporada | Período | Foco | Ativos | Manutenção | Hibernação |
 |---|---|---|---|---|---|
-| **T1 — Reta final ABDI** | 12/11 → 20/12/2026 | ABDI | Inglês, Pós IA (3×/sem desde 16/11), USD Job (mínimo), Latim (1×/sem), Temperança, Finanças, Saúde e Literatura (hábitos, desde 29/11) | — | LLM e COF (desde 16/11), AGI, Consciência IA |
-| **T2 — Reta final Pós IA** | 21/12/2026 → 18/02/2027 | Pós IA | Inglês, Latim (1×/sem), Finanças, Temperança, Saúde (prova de 5 km em 13/02), Literatura | USD Job (a cada 2 semanas) | LLM, COF, AGI, Consciência IA (até 22/02) |
-| **T3 — Ofensiva USD** | 22/02/2027 → A DEFINIR | USD Job | Inglês (entrevista), LLM (portfólio), Latim (3×/sem), Finanças, Temperança, Saúde (ciclo de 10 km), Literatura | COF, AGI/Consciência IA (sábado, alternados) | — |
+| **T1 — Reta final ABDI** | 12/11 → 20/12/2026 | ABDI | Inglês, Pós IA (3×/sem desde 16/11), USD Job (mínimo), Latim (1×/sem), Temperança, Finanças, Saúde e Literatura (hábitos, desde 29/11; noites em versão mínima de 07/12 a 20/12) | — | LLM e COF (desde 16/11), AGI, Consciência IA, AI Eng Master (pré-início) |
+| **T2 — Reta final Pós IA** | 21/12/2026 → 18/02/2027 | Pós IA | Inglês, Finanças, Temperança, Saúde (prova de 5 km em 13/02), Literatura, AI Eng Master (só terça, desde 05/01) | USD Job e Latim (a cada 2 semanas, no sábado) | LLM, COF, AGI, Consciência IA (até 22/02) |
+| **T3 — Ofensiva USD** | 22/02/2027 → A DEFINIR | USD Job | Inglês (entrevista), AI Eng Master (ciclo completo, dentro das horas do USD Job), LLM (portfólio), Latim (3×/sem), Finanças, Temperança, Saúde (ciclo de 10 km), Literatura | COF, AGI/Consciência IA (sábado, alternados) | — |
 
 A grade da T1 e a da T2 estão em [plano-diario.md](plano-diario.md). A da T2 será confirmada na revisão de 20/12, já com o resultado da prova.

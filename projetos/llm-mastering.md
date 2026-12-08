@@ -2,7 +2,7 @@
 nome: LLM
 slug: llm-mastering
 pasta: C:\www\LLM-Mastering
-prioridade: 10
+prioridade: 11
 modo-T1: hibernação (desde 2026-11-16)
 volta-em: 2027-02-22
 horario-T3: Bloco 2 + bloco de portfólio do USD Job
@@ -23,6 +23,8 @@ Cap. 6 (Fine-Tuning) lido, com nota escrita em 2026-11-05. Próximo: cap. 7 (Adv
 
 ## Hibernação
 Pausado de propósito de 2026-11-16 a 2027-02-21: o Bloco 2 de sexta foi para a Pós IA, que tem prazo em 18/02/2027. A disciplina 7 da Pós IA (Processamento de dados e Fine-Tuning) cobre um tema vizinho ao do cap. 7. Volta em **2027-02-22**, na T3.
+
+**Fonte do AI Eng Master (desde 07/12):** o `ai-eng-master` lê as notas e os livros daqui (só leitura) a partir de 05/01/2027, mesmo com o LLM hibernando. Na volta (T3), avaliar se o bloco semanal do LLM se junta ao AI Eng Master.
 
 ## Ritmo
 - **T1 e T2 (até 21/02/2027):** hibernação.

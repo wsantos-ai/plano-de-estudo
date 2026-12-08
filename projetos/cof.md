@@ -2,7 +2,7 @@
 nome: COF
 slug: cof
 pasta: C:\www\cof
-prioridade: 11
+prioridade: 12
 modo-T1: hibernação (desde 2026-11-16)
 volta-em: 2027-02-22
 horario-T3: sábado, alternando com AGI/Consciência IA
